@@ -5,7 +5,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
-
+ 
 
 def load_data():
     """Charge le dataset (569 observations, 30 variables numériques, cible binaire)."""
