@@ -17,7 +17,7 @@ def build_model():
     """Pipeline : normalisation (StandardScaler) puis régression logistique."""
     return Pipeline([
         ("scaler", StandardScaler()),
-        ("classifier", LogisticRegression(max_iter=1000, random_state=42))
+        ("classifier", LogisticRegression(max_iter=1000, C=1e-9, random_state=42))
     ])
 
 
